@@ -18,9 +18,9 @@ I run JellyFuse, building AI voice agent systems for local service businesses �
 
 I also build local-first web apps — vanilla JS, no framework, zero-dependency Node servers. These show the same care for clean state management and readable code at a smaller scale:
 
-- **[fitcore](https://github.com/JohnnyTenorio-JellyFuse/fitcore)** — a multi-view fitness tracking app
-- **[nutrition-planner](https://github.com/JohnnyTenorio-JellyFuse/nutrition-planner)** — a nutrition/meal-planning app plus React UI prototypes
-- **[task-tracker](https://github.com/JohnnyTenorio-JellyFuse/task-tracker)** — a single-file to-do app with inline editing and XSS-safe rendering
+- **[fitcore](https://github.com/JohnnyTenorio-JellyFuse/fitcore)** — a multi-view fitness tracking app (https://fitcore-swart.vercel.app/)
+- **[nutrition-planner](https://github.com/JohnnyTenorio-JellyFuse/nutrition-planner)** — a nutrition/meal-planning app plus React UI prototypes (https://nutrition-planner-eight.vercel.app/)
+- **[task-tracker](https://github.com/JohnnyTenorio-JellyFuse/task-tracker)** — a single-file to-do app with inline editing and XSS-safe rendering (https://task-tracker-livid-five.vercel.app/)
 
 ---
 
