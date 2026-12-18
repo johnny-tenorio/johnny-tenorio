@@ -1,27 +1,28 @@
-### Hi, I'm Johnny — I build AI voice agents and the automation behind them
+# Hi, I'm Johnny
 
-I run JellyFuse, building AI voice agent systems for local service businesses — receptionists that answer calls, qualify leads, check calendar availability in real time, and book appointments. The repos below are real workflows pulled from production (credentials and account-specific IDs removed).
+I build games, apps, websites and AI agents, and I like working with new tech as soon as it lands.
 
----
+## Currently building: DEAD SIGNAL
 
-### AI agent backend
+A sci-fi action survival horror game in Unreal Engine 5, aimed at PlayStation 5. A hacked neural implant network turns Washington, D.C. into an outbreak zone, and five strangers have to survive it together, solo or in co-op. The first playable mission, *Black Noon*, runs on Windows with controller support and two-player co-op. The repo is private while it's in development.
 
-**[n8n-voice-agent-backend](https://github.com/JohnnyTenorio-JellyFuse/n8n-voice-agent-backend)** — the core architecture: a single webhook handling two distinct cases — live tool calls during a phone conversation (checking calendar availability in real time) and post-call transcript processing (extracting structured data, updating a CRM, branching into booking confirmation or follow-up). This dual-path pattern is the template behind every client agent I build.
+## Apps
 
-**[n8n-client-automation-plumbing](https://github.com/JohnnyTenorio-JellyFuse/n8n-client-automation-plumbing)** — that same template adapted into two sellable tiers for a plumbing client: a lightweight "don't miss a call" Starter plan, and a full Growth plan with calendar booking, urgency classification, and CRM logging. Includes the agent's system prompt and a setup guide.
+Local-first web apps built with vanilla JavaScript and zero-dependency Node servers:
 
-**[n8n-jellyfuse-automations](https://github.com/JohnnyTenorio-JellyFuse/n8n-jellyfuse-automations)** — the operations pipeline that runs around the agents: lead intake, automated proposal generation, a multi-day follow-up sequence, and testimonial collection, all backed by Notion.
+- **[fitcore](https://github.com/JohnnyTenorio-JellyFuse/fitcore)**: a multi-view fitness tracking app ([live demo](https://fitcore-swart.vercel.app/))
+- **[nutrition-planner](https://github.com/JohnnyTenorio-JellyFuse/nutrition-planner)**: nutrition and meal planning, plus React UI prototypes ([live demo](https://nutrition-planner-eight.vercel.app/))
+- **[task-tracker](https://github.com/JohnnyTenorio-JellyFuse/task-tracker)**: a single-file to-do app with inline editing and XSS-safe rendering ([live demo](https://task-tracker-livid-five.vercel.app/))
 
----
+## Websites
 
-### Other projects
+I design and build websites and web apps, using Next.js, Supabase and Vercel.
 
-I also build local-first web apps — vanilla JS, no framework, zero-dependency Node servers. These show the same care for clean state management and readable code at a smaller scale:
+## AI agents
 
-- **[fitcore](https://github.com/JohnnyTenorio-JellyFuse/fitcore)** — a multi-view fitness tracking app ([live demo](https://fitcore-swart.vercel.app/))
-- **[nutrition-planner](https://github.com/JohnnyTenorio-JellyFuse/nutrition-planner)** — a nutrition/meal-planning app plus React UI prototypes ([live demo](https://nutrition-planner-eight.vercel.app/))
-- **[task-tracker](https://github.com/JohnnyTenorio-JellyFuse/task-tracker)** — a single-file to-do app with inline editing and XSS-safe rendering ([live demo](https://task-tracker-livid-five.vercel.app/))
+I've built AI voice agents for local service businesses: phone receptionists that answer calls, qualify leads, check calendar availability in real time and book appointments, with n8n running the automation behind them.
 
----
+- **[n8n-voice-agent-backend](https://github.com/JohnnyTenorio-JellyFuse/n8n-voice-agent-backend)**: one webhook that handles live tool calls during a phone conversation and processes the transcript after the call, extracting the data, updating a CRM and routing to a booking confirmation or a follow-up.
+- **[n8n-client-automation-plumbing](https://github.com/JohnnyTenorio-JellyFuse/n8n-client-automation-plumbing)**: that same backend adapted for a plumbing business in two tiers, with the agent's system prompt and a setup guide.
 
-Every n8n export here was used in production. Credentials, database IDs, and account-specific identifiers have been replaced with placeholders — the logic and architecture are real.
+These are real production workflows, with credentials and account IDs replaced by placeholders.
