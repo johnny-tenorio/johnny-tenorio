@@ -16,7 +16,9 @@ Local-first web apps built with vanilla JavaScript and zero-dependency Node serv
 
 ## Websites
 
-I design and build websites and web apps, using Next.js, Supabase and Vercel.
+I design and build websites and web apps, using Next.js, Supabase and Vercel. Here are examples of recent websites that I have built for clients.
+JellyFuse.com
+JellyFuseAcademy.com
 
 ## AI agents
 
